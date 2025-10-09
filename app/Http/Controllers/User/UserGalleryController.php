@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\About;
 use App\Models\Gallery;
 use App\Models\GalleryImage;
+use App\Models\PageHeaderImage;
 use Illuminate\Http\Request;
 
 class UserGalleryController extends Controller
@@ -13,9 +14,10 @@ class UserGalleryController extends Controller
     public function index()
     {
         $data = [
-            'galleries'     => Gallery::with('firstImage')->get(),
-            'about'         => About::first(),
-            'content'       => 'user/gallery/index'
+            'galleries'         => Gallery::with('firstImage')->get(),
+            'about'             => About::first(),
+            'pageHeaderImage'   => PageHeaderImage::first(),
+            'content'           => 'user/gallery/index'
         ];
 
         return view('user.layouts.wrapper', $data);
@@ -38,6 +40,7 @@ class UserGalleryController extends Controller
                 ->where('image', 'like', '%.mp4')
                 ->get(),
             'about'     => About::first(),
+            'pageHeaderImage'   => PageHeaderImage::first(),
             'content'   => 'user/gallery/detail'
         ];
 

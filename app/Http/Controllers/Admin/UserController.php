@@ -57,4 +57,29 @@ class UserController extends Controller
 
         return view('admin.layouts.wrapper', $data);
     }
+
+    public function update(Request $request, $id)
+    {
+        $user = User::findOrFail($id);
+
+        $data = $request->validate([
+            'full_name' => 'nullable',
+            'role'      => 'nullable',
+            'email'     => 'nullable|email',
+            'password'  => 'nullable'
+        ]);
+
+        // 🔹 Cek apakah ada input password
+        if ($request->filled('password')) {
+            $data['password'] = Hash::make($request->password);
+        } else {
+            // 🔹 Jika kosong, hapus dari array supaya tidak menimpa password lama
+            unset($data['password']);
+        }
+
+        $user->update($data);
+
+        Alert::success('Success!', 'User updated successfully');
+        return redirect()->route('admin.users.index');
+    }
 }

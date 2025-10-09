@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\ArticleController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\GalleryController;
 use App\Http\Controllers\Admin\GalleryImageController;
+use App\Http\Controllers\Admin\PageHeaderImageController;
 use App\Http\Controllers\Admin\SchoolHistoryController;
 use App\Http\Controllers\Admin\SliderController;
 use App\Http\Controllers\Admin\SocialMediaController;
@@ -18,6 +19,7 @@ use App\Http\Controllers\User\UserGalleryController;
 use App\Http\Controllers\User\UserSchoolHistoryController;
 use App\Http\Controllers\User\UserTeacherController;
 use App\Http\Controllers\User\UserVisionMissionController;
+use App\Models\PageHeaderImage;
 use Illuminate\Support\Facades\Route;
 
 // Route::get('/', function () {
@@ -43,6 +45,7 @@ Route::middleware('auth')->prefix('admin')->name('admin.')->group(function () {
     Route::resource('article', ArticleController::class);
     Route::resource('social-media', SocialMediaController::class);
     Route::resource('gallery', GalleryController::class);
+    Route::resource('page-header-image', PageHeaderImageController::class);
 
     Route::get('/gallery/{id}/image-upload', [GalleryImageController::class, 'index'])->name('gallery-image-upload');
     Route::put('/gallery/{id}/process-image-upload', [GalleryImageController::class, 'store'])->name('gallery-image-upload-process');

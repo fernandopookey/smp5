@@ -10,7 +10,8 @@
     }
 </style>
 
-<section class="hero-wrap hero-wrap-2" style="background-image: url('{{ asset('master-users/images/bg_2.jpg') }}');">
+<section class="hero-wrap hero-wrap-2"
+    style="background-image: url('{{ Storage::url($pageHeaderImage->image ?? '') }}');">
     <div class="overlay"></div>
     <div class="container">
         <div class="row no-gutters slider-text align-items-center justify-content-center">

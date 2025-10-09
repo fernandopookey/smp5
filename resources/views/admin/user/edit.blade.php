@@ -39,14 +39,14 @@
                             </div>
                             <div class="col-md-6 mb-4">
                                 <label class="form-label">Password</label>
-                                <input type="text" name="password" class="form-control" required autocomplete="off">
+                                <input type="text" name="password" class="form-control" autocomplete="off">
                                 <small>*Biarkan kosong jika tidak diubah</small>
                             </div>
                         </div>
                         <div class="row">
                             <div class="ml-3 text-around">
                                 <button type="submit" class="btn btn-primary">Save</button>
-                                <a href="{{ route('admin.slider.index') }}" class="btn btn-secondary">Back</a>
+                                <a href="{{ route('admin.users.index') }}" class="btn btn-secondary">Back</a>
                             </div>
                         </div>
                     </div>
