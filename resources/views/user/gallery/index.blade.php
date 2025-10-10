@@ -4,10 +4,9 @@
         <div class="container">
             <div class="row no-gutters slider-text align-items-center justify-content-center">
                 <div class="col-md-9 ftco-animate text-center">
-                    <h1 class="mb-2 bread">Pricing</h1>
-                    <p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i
-                                    class="ion-ios-arrow-forward"></i></a></span> <span>Pricing <i
-                                class="ion-ios-arrow-forward"></i></span></p>
+                    <h1 class="mb-2 bread">Gallery</h1>
+                    <p class="breadcrumbs"><span class="mr-2"><a href="{{ route('user-home') }}">Beranda <i
+                                    class="ion-ios-arrow-forward"></i></a></span> <span>Gallery</span></p>
                 </div>
             </div>
         </div>
@@ -26,7 +25,7 @@
                                 style="background-image: url('{{ $gallery->firstImage ? asset('storage/' . $gallery->firstImage->image) : asset('master-users/images/no-image.jpg') }}');">
                             </div>
                             <div class="px-4">
-                                <p>{!! Str::limit($gallery->note, '28', '...') !!}</p>
+                                <p>{!! Str::limit($gallery->note, '27', '...') !!}</p>
                             </div>
                             <p class="button text-center"><a href="{{ route('user-gallery-detail', $gallery->slug) }}"
                                     class="btn btn-primary px-4 py-3">Lihat

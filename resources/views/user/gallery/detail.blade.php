@@ -30,7 +30,12 @@
     <div class="container">
         <div class="row no-gutters slider-text align-items-center justify-content-center">
             <div class="col-md-9 ftco-animate text-center">
-                <h1 class="mb-2 bread">{{ $gallery->title }}</h1>
+                <h1 class="mb-2 bread">Album Foto</h1>
+                <p class="breadcrumbs"><span class="mr-2"><a href="{{ route('user-home') }}">Beranda <i
+                                class="ion-ios-arrow-forward"></i></a></span> <span class="mr-2"><a
+                            href="{{ route('user-gallery') }}">Gallery <i class="ion-ios-arrow-forward"></i></a></span>
+                    <span>Album Foto</span>
+                </p>
             </div>
         </div>
     </div>
@@ -40,7 +45,9 @@
 <div class="popular_causes_area my-5">
     <div class="container">
         <hr class="my-3" style="height: 2px; background-color: black; border: none;">
-        <p class="text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, ducimus!</p>
+        <div class="gallery-note text-center">
+            {!! $gallery->note !!}
+        </div>
         <hr class="my-3" style="height: 2px; background-color: black; border: none;">
 
         <div class="row">

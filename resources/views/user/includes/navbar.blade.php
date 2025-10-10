@@ -59,7 +59,7 @@
                 </li>
                 <li
                     class="nav-item dropdown 
-                    {{ in_array(Route::currentRouteName(), ['user-teacher', 'user-school-history']) ? 'active' : '' }}">
+                    {{ in_array(Route::currentRouteName(), ['user-teacher']) ? 'active' : '' }}">
                     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
                         data-bs-toggle="dropdown" aria-expanded="false">
                         Civitas Akademik

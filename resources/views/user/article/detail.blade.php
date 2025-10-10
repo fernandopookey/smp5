@@ -3,11 +3,12 @@
     <div class="container">
         <div class="row no-gutters slider-text align-items-center justify-content-center">
             <div class="col-md-9 ftco-animate text-center">
-                <h1 class="mb-2 bread">{{ $article->title }}</h1>
-                {{-- <p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i
+                <h1 class="mb-2 bread">Baca Artikel</h1>
+                <p class="breadcrumbs"><span class="mr-2"><a href="{{ route('user-home') }}">Beranda <i
                                 class="ion-ios-arrow-forward"></i></a></span> <span class="mr-2"><a
-                            href="index.html">Blog <i class="ion-ios-arrow-forward"></i></a></span> <span>Blog Single <i
-                            class="ion-ios-arrow-forward"></i></span></p> --}}
+                            href="{{ route('user-gallery') }}">Artikel <i class="ion-ios-arrow-forward"></i></a></span>
+                    <span>Baca Artikel</span>
+                </p>
             </div>
         </div>
     </div>
