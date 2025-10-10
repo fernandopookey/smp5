@@ -76,6 +76,7 @@ class ArticleController extends Controller
     public function update(Request $request, $id)
     {
         $article = Article::find($id);
+        // dd($article);
         $data = $request->validate([
             'title'         => 'nullable',
             'description'   => 'nullable',

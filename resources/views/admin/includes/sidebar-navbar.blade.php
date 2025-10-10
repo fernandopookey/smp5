@@ -2,7 +2,7 @@
 <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
 
     <!-- Sidebar - Brand -->
-    <a class="sidebar-brand d-flex align-items-center justify-content-center" href="index.html">
+    <a class="sidebar-brand d-flex align-items-center justify-content-center" href="{{ route('admin.dashboard.index') }}">
         <div class="sidebar-brand-icon rotate-n-15">
             <i class="fas fa-laugh-wink"></i>
         </div>
@@ -66,7 +66,7 @@
 
     <!-- Heading -->
     <div class="sidebar-heading">
-        Page
+        Pages
     </div>
 
     <!-- Nav Item - Pages Collapse Menu -->
@@ -95,43 +95,37 @@
     <!-- Nav Item - Tables -->
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.school-history.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-scroll"></i>
             <span>Sejarah Sekolah</span></a>
     </li>
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.vision-mission.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-sun"></i>
             <span>Visi & Misi</span></a>
     </li>
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.teacher.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fa fa-user" aria-hidden="true"></i>
             <span>Guru</span></a>
     </li>
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.about-us.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-info-circle"></i>
             <span>Tentang Kami</span></a>
     </li>
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.article.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-newspaper"></i>
             <span>Article</span></a>
     </li>
 
     <li class="nav-item">
-        <a class="nav-link" href="{{ route('admin.users.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
-            <span>User</span></a>
-    </li>
-
-    <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.social-media.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-hashtag"></i>
             <span>Social Media</span></a>
     </li>
 
@@ -143,18 +137,33 @@
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.slider.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fas fa-sliders-h"></i>
             <span>Slider</span></a>
     </li>
 
     <li class="nav-item">
         <a class="nav-link" href="{{ route('admin.gallery.index') }}">
-            <i class="fa fa-history" aria-hidden="true"></i>
+            <i class="fa fa-camera-retro" aria-hidden="true"></i>
             <span>Gallery</span></a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="{{ route('admin.users.index') }}">
+            <i class="fa fa-user" aria-hidden="true"></i>
+            <span>User</span></a>
     </li>
 
     <!-- Divider -->
     <hr class="sidebar-divider d-none d-md-block">
+    <div class="sidebar-heading">
+        Layouts
+    </div>
+
+    <li class="nav-item">
+        <a class="nav-link" href="{{ route('admin.page-header-image.index') }}">
+            <i class="fa fa-camera-retro" aria-hidden="true"></i>
+            <span>Page Header Image</span></a>
+    </li>
 
     <!-- Sidebar Toggler (Sidebar) -->
     <div class="text-center d-none d-md-inline">
@@ -179,7 +188,7 @@
             </button>
 
             <!-- Topbar Search -->
-            <form class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
+            {{-- <form class="d-none d-sm-inline-block form-inline mr-auto ml-md-3 my-2 my-md-0 mw-100 navbar-search">
                 <div class="input-group">
                     <input type="text" class="form-control bg-light border-0 small" placeholder="Search for..."
                         aria-label="Search" aria-describedby="basic-addon2">
@@ -189,7 +198,7 @@
                         </button>
                     </div>
                 </div>
-            </form>
+            </form> --}}
 
             <!-- Topbar Navbar -->
             <ul class="navbar-nav ml-auto">
@@ -218,7 +227,7 @@
                 </li>
 
                 <!-- Nav Item - Alerts -->
-                <li class="nav-item dropdown no-arrow mx-1">
+                {{-- <li class="nav-item dropdown no-arrow mx-1">
                     <a class="nav-link dropdown-toggle" href="#" id="alertsDropdown" role="button"
                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                         <i class="fas fa-bell fa-fw"></i>
@@ -268,10 +277,10 @@
                         <a class="dropdown-item text-center small text-gray-500" href="#">Show All
                             Alerts</a>
                     </div>
-                </li>
+                </li> --}}
 
                 <!-- Nav Item - Messages -->
-                <li class="nav-item dropdown no-arrow mx-1">
+                {{-- <li class="nav-item dropdown no-arrow mx-1">
                     <a class="nav-link dropdown-toggle" href="#" id="messagesDropdown" role="button"
                         data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
                         <i class="fas fa-envelope fa-fw"></i>
@@ -336,7 +345,7 @@
                         <a class="dropdown-item text-center small text-gray-500" href="#">Read More
                             Messages</a>
                     </div>
-                </li>
+                </li> --}}
 
                 <div class="topbar-divider d-none d-sm-block"></div>
 

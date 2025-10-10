@@ -1,7 +1,20 @@
 7 OKTOBER 2025
 CONTROLLER
-- UserVisionMissionController
-- HomeController
+- Create New Controller (PageHeaderImageController)
 
-VIEW
-- user->home->index
+VIEWS
+- Edit auth->login
+- Edit layouts->guest
+- Edit admin->includes->sidebar-navbar
+- Edit 
+
+
+MODEL
+- Create New Model (PageHeaderImage)
+
+
+
+
+
+DATABASE
+- create table (page_header_images)
