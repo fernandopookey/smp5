@@ -24,7 +24,7 @@
                             </div>
                             <div class="col-md-6 mt-2">
                                 <label class="form-label">Gambar</label>
-                                <input type="file" name="images" multiple class="form-control"
+                                <input type="file" name="image" multiple class="form-control"
                                     onchange="loadFile(event)">
                                 <img id="output" class="img-fluid mt-2 mb-4"
                                     src="{{ Storage::url($article->image ?? '') }}"
