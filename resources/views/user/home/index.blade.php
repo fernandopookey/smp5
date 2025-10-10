@@ -638,6 +638,43 @@
         </div>
     </section>
 
+    <section class="ftco-section">
+        <div class="container">
+            <div class="row justify-content-center mb-5 pb-2">
+                <div class="col-md-8 text-center heading-section ftco-animate">
+                    <h2 class="mb-4"><span>Album</span> Kami</h2>
+                    {{-- <p>Separated they live in. A small river named Duden flows by their place and supplies it with the
+                    necessary regelialia. It is a paradisematic country</p> --}}
+                </div>
+            </div>
+
+            <div class="row">
+                @foreach ($galleries as $gallery)
+                    <div class="col-md-6 course d-lg-flex ftco-animate mb-4">
+                        <div class="img"
+                            style="background-image: url('{{ $gallery->first_image ? asset('storage/' . $gallery->first_image->image) : asset('master-users/images/default.jpg') }}');">
+                        </div>
+                        <div class="text bg-light p-4">
+                            <h3><a href="#">{{ Str::limit($gallery->title, 18, '....') }}</a></h3>
+                            <p>{!! Str::limit($gallery->note, 40, '....') !!}</p>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+
+            {{-- Tombol Lihat Selengkapnya --}}
+            <div class="row mt-4">
+                <div class="col text-center">
+                    <a href="{{ route('user-gallery') }}" class="btn btn-secondary px-4 py-2">
+                        Lihat Selengkapnya
+                        <span class="ion-ios-arrow-round-forward"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
     {{-- <section class="ftco-gallery">
         <div class="container-wrap">
             <div class="row no-gutters">
